@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hungry Ghost - Delicious flavours await. Fresh, high-quality ingredients and a warm atmosphere.">
+    <title>Hungry Ghost | Delicious Flavours Await</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">Hungry <span>Ghost</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#booking">Book a Table</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero"
+            style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop');">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="fade-in">Welcome to Hungry Ghost</h1>
+                <p class="fade-in-delayed">Delicious Flavours Await</p>
+                <div class="hero-btns fade-in-delayed">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#booking" class="btn btn-secondary">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 class="section-title">Our Story</h2>
+                        <p>At Hungry Ghost, we believe food is more than just sustenance; it's an experience. Our chefs
+                            combine traditional techniques with modern flair to create dishes that haunt your senses in
+                            the best way possible.</p>
+                        <p>Located in the heart of the city, we provide a haunt for food lovers who crave fresh,
+                            high-quality ingredients and a vibrant atmosphere.</p>
+                    </div>
+                    <div class="about-image-card">
+                        <div class="feature-tag">Fresh & Local</div>
+                        <img src="https://images.unsplash.com/photo-1600565191309-fa9f8e4e9a8f?q=80&w=2070&auto=format&fit=crop"
+                            alt="Chef preparing fresh food" class="about-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="section bg-light">
+            <div class="container text-center">
+                <h2 class="section-title">Why Choose Us</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌿</div>
+                        <h3>Fresh Food</h3>
+                        <p>Locally sourced, flavorful ingredients prepared daily.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✨</div>
+                        <h3>Great Vibe</h3>
+                        <p>A warm and welcoming atmosphere for any occasion.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👩‍🍳</div>
+                        <h3>Expert Service</h3>
+                        <p>Friendly staff dedicated to making your visit special.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Preview -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2 class="section-title text-center">Gallery Preview</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item"><img
+                            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974&auto=format&fit=crop"
+                            alt="Gourmet Dish"></div>
+                    <div class="gallery-item"><img
+                            src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=2070&auto=format&fit=crop"
+                            alt="Signature Cocktails"></div>
+                    <div class="gallery-item"><img
+                            src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=2069&auto=format&fit=crop"
+                            alt="Chef Plating"></div>
+                    <div class="gallery-item"><img
+                            src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=2070&auto=format&fit=crop"
+                            alt="Restaurant Vibe"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="section menu-section">
+            <div class="container">
+                <h2 class="section-title text-center">Our Menu</h2>
+
+                <div class="menu-tabs">
+                    <button class="menu-tab active" data-category="starters">Starters</button>
+                    <button class="menu-tab" data-category="mains">Main Courses</button>
+                    <button class="menu-tab" data-category="specials">Specials</button>
+                    <button class="menu-tab" data-category="desserts">Desserts</button>
+                </div>
+
+                <div class="menu-content" id="menu-items">
+                    <!-- Starters (Active by default) -->
+                    <div class="menu-grid active" id="starters">
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3>Crispy Ghost Tempura</h3>
+                                <p>Lightly battered seasonal vegetables with a spicy dipping sauce.</p>
+                                <span class="price">£8.50</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3>Spicy Tuna Tartare</h3>
+                                <p>Fresh tuna with avocado, lime, and wonton crisps.</p>
+                                <span class="price">£12.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Other sections will be toggleable via JS -->
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="#booking" class="btn btn-primary">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" class="section bg-light">
+            <div class="container">
+                <div class="booking-container">
+                    <div class="booking-text">
+                        <h2 class="section-title">Book a Table</h2>
+                        <p>Reserve your spot today and enjoy a hauntingly good meal.</p>
+                        <div class="whatsapp-booking">
+                            <a href="https://wa.me/1234567890" target="_blank" class="btn btn-whatsapp">
+                                <span>📱</span> Book via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    <form id="booking-form" class="booking-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Phone" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Email (Optional)">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" id="guests" name="guests" placeholder="Number of Guests" min="1"
+                                required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Reserve Now</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 class="section-title">Contact Us</h2>
+                        <div class="info-item">
+                            <strong>📍 Address:</strong>
+                            <p>123 Culinary Lane, Foodie City, FC1 2GH</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>📞 Phone:</strong>
+                            <p>+44 123 456 7890</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>⏰ Opening Hours:</strong>
+                            <p>Mon-Fri: 12pm - 10pm<br>Sat-Sun: 10am - 11pm</p>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <!-- Static Map Placeholder for now -->
+                        <div class="map-placeholder">
+                            <span>Interactive Map Location</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">Hungry <span>Ghost</span></div>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook">FB</a>
+                <a href="#" aria-label="Instagram">IG</a>
+            </div>
+            <p>&copy; 2026 Hungry Ghost Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
